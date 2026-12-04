@@ -62,8 +62,8 @@ Copy for LinkedIn (edit the first line if you want):
 
 > I gated a support bot on retrieval quality, not vibes.
 > 40 Nimbus help-center questions. Weakening the retriever (top-1, no title boost) cut mean context recall 0.88 → 0.74. CI failed at a 0.05 threshold.
-> Harness: https://github.com/JohnCarl-30/rag-eval-harness
-> Case study: https://github.com/JohnCarl-30/rag-eval-harness/blob/main/docs/nimbus-case-study.md
+> Harness: https://github.com/dyeyyyccc/rag-eval-harness
+> Case study: https://github.com/dyeyyyccc/rag-eval-harness/blob/main/docs/nimbus-case-study.md
 > Resume: Shipped a RAG eval harness and gated a support bot: a weaker retriever cut mean context recall 0.88 → 0.74 and failed CI at a 0.05 threshold (40-row golden set).
 
 The second incident is the index, not k. [Chunking case study](nimbus-chunking.md).

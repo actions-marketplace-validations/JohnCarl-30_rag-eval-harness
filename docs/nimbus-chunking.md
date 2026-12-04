@@ -70,7 +70,7 @@ uv run rag-eval regress \
 
 What stayed in production: title-boosted top-3 **articles**. `chunked` and `hybrid-chunked` are A/B flags. The next knob is unique-slug after scoring chunks, not swapping the CI default.
 
-Relaydesk notes: [`eval/README.md`](https://github.com/JohnCarl-30/relaydesk/blob/main/eval/README.md) in that repo.
+Relaydesk notes: [`eval/README.md`](https://github.com/dyeyyyccc/relaydesk/blob/main/eval/README.md) in that repo.
 
 ## Record / post
 
@@ -84,5 +84,5 @@ Copy for LinkedIn (edit the first line if you want):
 
 > I changed the index, not k, and the gate still said no.
 > Same 40 Nimbus questions. Paragraph chunks doubled lexical context precision (0.063 → 0.150) and cut recall 0.880 → 0.782. CI failed at 0.05. Production still retrieves whole articles.
-> Write-up: https://github.com/JohnCarl-30/rag-eval-harness/blob/main/docs/nimbus-chunking.md
+> Write-up: https://github.com/dyeyyyccc/rag-eval-harness/blob/main/docs/nimbus-chunking.md
 > Resume: Chunked a help center to raise context precision (0.063 → 0.150); recall dropped 0.098 and failed a 0.05 CI gate, so production stayed on article-level retrieval.

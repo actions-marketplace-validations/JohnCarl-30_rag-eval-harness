@@ -1,6 +1,6 @@
 # rag-eval-harness
 
-[![CI](https://github.com/JohnCarl-30/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnCarl-30/rag-eval-harness/actions/workflows/ci.yml)
+[![CI](https://github.com/dyeyyyccc/rag-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/dyeyyyccc/rag-eval-harness/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/rag-eval-harness)](https://pypi.org/project/rag-eval-harness/)
 [![Marketplace](https://img.shields.io/badge/Marketplace-RAG%20Eval%20Regression%20Gate-purple?logo=github)](https://github.com/marketplace/actions/rag-eval-regression-gate)
 [![Python](https://img.shields.io/pypi/pyversions/rag-eval-harness)](https://pypi.org/project/rag-eval-harness/)
@@ -40,7 +40,7 @@ This is not a RAG framework. There is no ingestion or retrieval stack. Evaluatio
 Requires Python 3.11+ ([uv](https://docs.astral.sh/uv/) recommended) and, for the UI, Node 20+.
 
 ```bash
-git clone https://github.com/JohnCarl-30/rag-eval-harness.git && cd rag-eval-harness
+git clone https://github.com/dyeyyyccc/rag-eval-harness.git && cd rag-eval-harness
 uv sync
 ./scripts/demo.sh
 ```
@@ -132,7 +132,7 @@ Docs: [adapters](docs/adapters.md) · [metrics](docs/metrics.md) · [CI](docs/ci
 `stub` is keyless CI smoke. Hashes look healthy on junk contexts. Use `lexical` for a real gate.
 
 ```yaml
-- uses: JohnCarl-30/rag-eval-harness@v0.3.3
+- uses: dyeyyyccc/rag-eval-harness@v0.3.3
   with:
     traces: tests/golden/traces.jsonl
     evaluator: lexical
@@ -142,7 +142,7 @@ Docs: [adapters](docs/adapters.md) · [metrics](docs/metrics.md) · [CI](docs/ci
     investigate: "true"      # and explain a failure (needs a model key)
 ```
 
-Public consumer: [Relaydesk](https://github.com/JohnCarl-30/relaydesk) fails PRs when Nimbus recall drops. See [docs/ci.md](docs/ci.md).
+Public consumer: [Relaydesk](https://github.com/dyeyyyccc/relaydesk) fails PRs when Nimbus recall drops. See [docs/ci.md](docs/ci.md).
 
 ## Development
 
